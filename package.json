@@ -1,0 +1,13 @@
+{
+  "name": "kayelis-king-net",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maquette du site vitrine Kayeli's King Net (ménage et nettoyage professionnel).",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
